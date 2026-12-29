@@ -1,0 +1,6 @@
+# Credenciales, sesiones y copias: NUNCA subir esta carpeta a un repositorio
+data/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

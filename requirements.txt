@@ -1,0 +1,19 @@
+# --- Servidor web ---
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.20
+
+# --- Servicios de música ---
+spotipy>=2.26,<3
+ytmusicapi>=1.12.5,<2
+
+# --- Descarga ---
+# [default] incluye yt-dlp-ejs y [deno] el motor JavaScript que YouTube exige hoy.
+# YouTube cambia a menudo: si fallan las descargas, actualiza con:
+#   pip install -U "yt-dlp[default,deno]"
+yt-dlp[default,deno]>=2026.12.12
+
+# --- Audio y metadatos ---
+mutagen>=1.47,<2
+# Trae un ffmpeg propio que se usa solo si no tienes ffmpeg en el PATH.
+imageio-ffmpeg>=0.6,<1
